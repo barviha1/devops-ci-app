@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/barviha1/devops-ci-app"
+app_tag: "f1f353dcb4c96b8d8c4a20db638228a51ed807b1"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
